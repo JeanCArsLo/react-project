@@ -1,0 +1,250 @@
+/*=============== HERO ===============*/
+.hero__container {
+    row-gap: 3rem;
+    padding-top: 2rem;
+}
+
+.hero__data {
+    text-align: center;
+}
+
+.hero__title {
+    font-size: var(--biggest-font-size);
+    margin-bottom: var(--mb-1-5);
+}
+
+.hero__description {
+    margin-bottom: var(--mb-2-5);
+}
+
+.hero__content-extra {
+    text-align: center;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, var(--container-color), var(--body-color));
+    border-radius: 1rem;
+    border: 1px solid var(--border-color);
+}
+
+.hero__tagline {
+    font-size: var(--h3-font-size);
+    color: var(--first-color);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/*=============== BENEFITS ===============*/
+.benefits__container {
+    grid-template-columns: 1fr;
+    justify-content: center;
+}
+
+.benefits__card {
+    background-color: var(--container-color);
+    padding: 2rem 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    transition: .3s;
+}
+
+.benefits__card:hover {
+    border-color: var(--first-color);
+    transform: translateY(-5px);
+}
+
+.benefits__subtitle {
+    font-size: var(--h3-font-size);
+    margin-bottom: var(--mb-0-75);
+}
+
+/*=============== ABOUT ===============*/
+.about__container {
+    row-gap: 2.5rem;
+}
+
+.about__data {
+    text-align: center;
+}
+
+.about__description {
+    margin-bottom: var(--mb-1-5);
+}
+
+.about__list {
+    display: grid;
+    row-gap: .75rem;
+    text-align: left;
+    justify-content: center;
+    margin-bottom: var(--mb-2);
+}
+
+.about__item {
+    display: flex;
+    align-items: center;
+    column-gap: .5rem;
+}
+
+.about__item::before {
+    content: '✓';
+    color: var(--first-color);
+    font-weight: bold;
+}
+
+.about__info-box {
+    background-color: var(--container-color);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    border-left: 4px solid var(--first-color);
+}
+
+.about__subtitle {
+    font-size: var(--h2-font-size);
+    margin-bottom: var(--mb-1);
+    color: var(--first-color);
+}
+
+.about__text {
+    margin-bottom: var(--mb-1);
+    line-height: 1.6;
+}
+
+/*=============== CONTACT ===============*/
+.contact__container {
+    background-color: var(--container-color);
+    padding: 2.5rem 1.5rem;
+    border-radius: 1.5rem;
+}
+
+.contact__form {
+    display: grid;
+    row-gap: 1.5rem;
+}
+
+.contact__group {
+    display: grid;
+    row-gap: 1.5rem;
+}
+
+.contact__box {
+    display: grid;
+    row-gap: .5rem;
+}
+
+.contact__label {
+    font-size: var(--small-font-size);
+    color: var(--title-color);
+    margin-left: .5rem;
+}
+
+.contact__input {
+    width: 100%;
+    background-color: var(--input-color);
+    color: var(--text-color);
+    padding: 1.25rem;
+    border-radius: .75rem;
+    border: 1px solid var(--border-color);
+    transition: .3s;
+}
+
+.contact__input::placeholder {
+    color: var(--text-color-light);
+}
+
+.contact__input:focus {
+    border-color: var(--first-color);
+}
+
+.contact__error {
+    font-size: var(--smaller-font-size);
+    color: #ff4d4d;
+    margin-top: .25rem;
+    margin-left: .5rem;
+}
+
+.invalid {
+    border-color: #ff4d4d !important;
+}
+
+.contact__button {
+    width: 100%;
+    border: none;
+}
+
+/*=============== NOTIFICATION ===============*/
+.notification {
+    position: fixed;
+    top: -100px;
+    right: 2rem;
+    background-color: var(--container-color);
+    padding: 1.25rem 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--first-color);
+    box-shadow: 0 8px 24px hsla(210, 100%, 60%, 0.2);
+    z-index: var(--z-fixed);
+    transition: .5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.notification__content {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+}
+
+.notification__icon {
+    width: 30px;
+    height: 30px;
+    background-color: var(--first-color);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.notification__message {
+    color: var(--title-color);
+    font-weight: var(--font-medium);
+}
+
+/* Show Notification */
+.show-notification {
+    top: 2rem;
+}
+
+/*=============== FOOTER ===============*/
+.footer {
+    padding: 3rem 0 2rem;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+}
+
+.footer__copy {
+    font-size: var(--smaller-font-size);
+    color: var(--text-color-light);
+}
+
+/*=============== BREAKPOINTS ===============*/
+/* For medium devices */
+@media screen and (min-width: 576px) {
+    .contact__group {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 1.5rem;
+    }
+}
+
+@media screen and (min-width: 767px) {
+    .hero__container, .about__container {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+    }
+
+    .hero__data, .about__data {
+        text-align: initial;
+    }
+
+    .benefits__container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
